@@ -1,6 +1,6 @@
-# Metodos Numéricos
+## Metodos Numéricos
 
-## Soluções de equações em uma variável
+### Soluções de equações em uma variável
 
 * [ ] [O método da Bissecção](https://github.com/CarlosAdir/Metodos-Numericos/wiki/2:Bisseccao)
 * [ ] [Interação de Ponto Fixo](https://github.com/CarlosAdir/Metodos-Numericos/wiki/2:Ponto-fixo)
@@ -9,22 +9,22 @@
 * [ ] Acelerando a convergência
 * [ ] Zeros de polinômios e o método de Muller
 
-## Interpolação e aproximação polinomial
+### Interpolação e aproximação polinomial
 
-## Derivadas Numérica e Integração
+### Derivadas Numérica e Integração
 
-## Equações diferenciais ordinárias de valor inicial
+### Equações diferenciais ordinárias de valor inicial
 
-## Métodos diretos para resolver sistemas lineares
+### Métodos diretos para resolver sistemas lineares
 
-## Técnicas Interativas na Algebra de Matrizes
+### Técnicas Interativas na Algebra de Matrizes
 
-## Teoria da Aproximação
+### Teoria da Aproximação
 
-## Aproximando autovalores
+### Aproximando autovalores
 
-## Soluções numéricas de sistema de equações não lineares
+### Soluções numéricas de sistema de equações não lineares
 
-## Problemas de valores de contorno para EDOs
+### Problemas de valores de contorno para EDOs
 
-## Soluções numéricas para EDPs
+### Soluções numéricas para EDPs
