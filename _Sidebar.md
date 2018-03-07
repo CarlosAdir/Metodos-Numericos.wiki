@@ -15,6 +15,11 @@
 
 ### Equações diferenciais ordinárias de valor inicial
 
+* [ ] [O método de Euler](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Metodo-de-Euler)
+* [ ] [Os métodos de Taylor de maior ordem](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Metodos-de-Taylor)
+* [ ] [O método de Runge-Kutta](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Metodo-de-Runge-Kutta)
+* [ ] [Passos multiplos](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Passos-multiplos)
+
 ### Métodos diretos para resolver sistemas lineares
 
 ### Técnicas Interativas na Algebra de Matrizes

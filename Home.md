@@ -3,7 +3,7 @@ Existem diversos livros e métodos para calculo numérico. Infelizmente muitos a
 Neste repositório contém diversos algoritmos implementados sobre calculo numérico, que vão desde achar raizes, interpolar, resolver EDOs(Equações diferenciais ordinárias), resolver sistemas lineares e não lineares, e EDPs(Equações Diferenciais Parciais). Não é objetivo desse wiki conter toda a teoria de como os algoritmos são constuidos, suas falhas ou como melhorar, pois esse é o objetivo do livro. O livro que explica muitos dos algoritmos aqui presentes será:
 
 
-Análise Numérica - Richard L. Burden e J. Douglas Faires 
+[Análise Numérica - Richard L. Burden e J. Douglas Faires](http://www.letmegooglethat.com/?q=An%C3%A1lise+Num%C3%A9rica+-+Richard+L.+Burden+e+J.+Douglas+Faires)
 
 
 ### Soluções de equações em uma variável
@@ -20,6 +20,11 @@ Análise Numérica - Richard L. Burden e J. Douglas Faires
 ### Derivadas Numérica e Integração
 
 ### Equações diferenciais ordinárias de valor inicial
+
+* [ ] [O método de Euler](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Metodo-de-Euler)
+* [ ] [Os métodos de Taylor de maior ordem](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Metodos-de-Taylor)
+* [ ] [O método de Runge-Kutta](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Metodo-de-Runge-Kutta)
+* [ ] [Passos multiplos](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Passos-multiplos)
 
 ### Métodos diretos para resolver sistemas lineares
 
