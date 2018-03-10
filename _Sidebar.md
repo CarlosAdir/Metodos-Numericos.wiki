@@ -1,28 +1,18 @@
 ## Metodos Numéricos
 
-### Soluções de equações em uma variável
+### Preliminares matemática e análises de erros
 
-* [ ] [O método da Bissecção](https://github.com/CarlosAdir/Metodos-Numericos/wiki/2:Bisseccao)
-* [ ] [Interação de Ponto Fixo](https://github.com/CarlosAdir/Metodos-Numericos/wiki/2:Ponto-fixo)
-* [ ] [Método de Newton e suas extensões](https://github.com/CarlosAdir/Metodos-Numericos/wiki/2:Newton)
-* [ ] Análise de erros para métodos iterativos
-* [ ] Acelerando a convergência
-* [ ] Zeros de polinômios e o método de Muller
+### [Soluções de equações em uma variável](https://github.com/CarlosAdir/Metodos-Numericos/wiki/2:Solucoes-de-equacoes-uma-variavel)
 
-### Interpolação e aproximação polinomial
+### [Interpolação e aproximação polinomial](https://github.com/CarlosAdir/Metodos-Numericos/wiki/3:Interpolacao-e-aproximacao-polinomial)
 
-### Derivadas Numérica e Integração
+### [Derivadas Numéricas e Integração](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Derivadas-Numéricas-e-Integracao)
 
-### Equações diferenciais ordinárias de valor inicial
+### [Equações diferenciais ordinárias de valor inicial](https://github.com/CarlosAdir/Metodos-Numericos/wiki/2:Solucoes-de-equacoes-uma-variavel)
 
-* [ ] [O método de Euler](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Metodo-de-Euler)
-* [ ] [Os métodos de Taylor de maior ordem](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Metodos-de-Taylor)
-* [ ] [O método de Runge-Kutta](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Metodo-de-Runge-Kutta)
-* [ ] [Passos multiplos](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Passos-multiplos)
+### [Métodos diretos para resolver sistemas lineares](https://github.com/CarlosAdir/Metodos-Numericos/wiki/6:Metodos-diretos-para-resolver-sistemas-lineares)
 
-### Métodos diretos para resolver sistemas lineares
-
-### Técnicas Interativas na Algebra de Matrizes
+### [Técnicas Iterativas na Algebra de Matrizes](https://github.com/CarlosAdir/Metodos-Numericos/wiki/7:Tecnicas-Iterativas-na-Algebra-de-Matrizes)
 
 ### Teoria da Aproximação
 
