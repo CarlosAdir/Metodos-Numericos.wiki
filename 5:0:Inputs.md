@@ -30,8 +30,8 @@ A solução exata é:
 <img src="https://latex.codecogs.com/gif.latex?t" title="t" /> | <img src="https://latex.codecogs.com/gif.latex?y(t)" title="y(t)" />
 ----|-----
 0   | -2
-0.2 | 
-0.4 | 
-0.6 | 
-0.8 | 
-1   | 
+0.2 | -2.628604634
+0.4 | -3.356375654
+0.6 | -4.276813284
+0.8 | -5.571177425
+1   | -7.667262602
