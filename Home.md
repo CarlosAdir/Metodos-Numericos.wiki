@@ -1,31 +1,48 @@
-Existem diversos livros e métodos para calculo numérico. Infelizmente muitos algoritmos não estão implementado em uma linguagem simples e/ou não estão comentados em livros, além de serem pouco interativos pois deve-se implementar em alguma linguagem e assim alterar valores como entrada inicial para então podermos entender. Esse processo demora bastante tempo e às vezes é inviável.
+# Metodos Numéricos
 
-Neste repositório contém diversos algoritmos implementados sobre calculo numérico, por exemplo, achar raizes, interpolar, resolver EDOs(Equações diferenciais ordinárias), resolver sistemas lineares e não lineares, e EDPs(Equações Diferenciais Parciais). Não é objetivo desse wiki conter toda a teoria de como os algoritmos são constuidos, suas falhas ou como melhorar, pois esse é o objetivo do livro e caso seja isso a sua necessidade, procure um. O livro que explica muitos dos algoritmos aqui presentes será:
+## Introdução
 
+Quando estudamos calculo na universidade, vemos diversos conceitos novos e aplicáveis no dia a dia. Desde aplicações em problemas simples de física até em problemas avançados como mecânica dos fluidos.
 
-[Análise Numérica - Richard L. Burden e J. Douglas Faires](http://www.letmegooglethat.com/?q=An%C3%A1lise+Num%C3%A9rica+-+Richard+L.+Burden+e+J.+Douglas+Faires)
+Contudo, fazemos diversas hipóteses para resolver os problemas, tais como considerar que as funções que trabalhamos são funções compostas de funções simples ou assumir que EDOs são de coeficientes constantes e de que EDOs são lineares, o que na maioria das vezes não é verdade. Tais hipóteses frequentemente não são boas para os nossos problemas e abrimos mão de obtermos uma solução analítica(seja porque é dificil, seja porque é impossível) e aceitamos ter valores aproximados.
 
-* Preliminares matemática e análises de erros
+Para isso serve Calculo Numérico: Utilizar os conceitos aprendidos em Calculo e aplicar em algoritmos que resolvam e achem soluções para os problemas, mesmo que aproximadas. Devido aos métodos serem aplicáveis no computador, existem erros envolvidos(aproximação numérica e truncamento devido ao hardware) e quanto mais precisão ser necessária, maior o custo computacional.
 
-* [Soluções de equações em uma variável](https://github.com/CarlosAdir/Metodos-Numericos/wiki/2:Solucoes-de-equacoes-uma-variavel)
+Devido à necessidade de aumentar a precisão implicar em aumentar o custo computacional, melhorar os algoritmos para que não aumente tanto o custo computacional é uma boa ideia e devido a isso existe uma grande teoria matemática que envolve o Calculo Numérico. Estudando esses algoritmos e analisando os erros envolvidos é possível escolher o melhor para cada aplicação.
 
-* [Interpolação e aproximação polinomial](https://github.com/CarlosAdir/Metodos-Numericos/wiki/3:Interpolacao-e-aproximacao-polinomial)
+Os livros de Calculo Numérico normalmente apresentam os algoritmos em pseudocódigos ou em [Fortran](https://pt.wikipedia.org/wiki/Fortran): uma linguagem pouca utilizada atualmente embora seja muito eficiente para calculo numérico. Por estarmos lidando com algoritmos para fins didáticos, optou-se por uma linguagem de sintaxe simples(Fortran não é simples) e então foi escolhida a linguagem [Python](https://pt.wikipedia.org/wiki/Python) em que prioriza a legibilidade do código sobre a velocidade ou expressividade.
 
-* [Derivadas Numéricas e Integração](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Derivadas-Numéricas-e-Integracao)
+Não é objetivo desse wiki conter toda a teoria de como os algoritmos são constuidos, suas falhas ou como melhorar, pois esse é o objetivo do livro e caso seja isso a sua necessidade, procure um. O livro que explica muitos dos algoritmos aqui presentes será o livro Análise Numérica de Richard L. Burden e J. Douglas Faires. No repositório e dentro de cada pasta contém READMEs que explicam apenas a organização das pastas e informam pouco sobre os algoritmos, pois o necessário de utilização está contido neste wiki.
 
-* [Equações diferenciais ordinárias de valor inicial](https://github.com/CarlosAdir/Metodos-Numericos/wiki/5:Equacoes-diferenciais-ordinarias-de-valor-inicial)
+## Objetivo
 
-* [Métodos diretos para resolver sistemas lineares](https://github.com/CarlosAdir/Metodos-Numericos/wiki/6:Metodos-diretos-para-resolver-sistemas-lineares)
+Implementar algoritmos de Calculo Numérico em Python e criar tutoriais de como utilizar os algoritmos implementados([veja o wiki](https://github.com/CarlosAdir/Metodos-Numericos/wiki)). Isso somente para fins didáticos.
 
-* [Técnicas Iterativas na Algebra de Matrizes](https://github.com/CarlosAdir/Metodos-Numericos/wiki/7:Tecnicas-Iterativas-na-Algebra-de-Matrizes)
+## Organização
 
-* Teoria da Aproximação
+A organização desse repositório segue uma ordem indicada pelo livro Análise Numérica de Richard L. Burden e J. Douglas Faires. Seguindo a mesma ordem dos capitulos:
 
-* Aproximando autovalores
+Metodos Numéricos
 
-* Soluções numéricas de sistema de equações não lineares
+1. [ ] Preliminares matemática e análises de erros
+2. [X] [Soluções de equações em uma variável](https://github.com/CarlosAdir/Metodos-Numericos/wiki/2:Solucoes-de-equacoes-uma-variavel)
+3. [X] [Interpolação e aproximação polinomial](https://github.com/CarlosAdir/Metodos-Numericos/wiki/3:Interpolacao-e-aproximacao-polinomial)
+4. [X] [Derivadas Numéricas e Integração](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Derivadas-Numéricas-e-Integracao)
+5. [X] [Equações diferenciais ordinárias de valor inicial](https://github.com/CarlosAdir/Metodos-Numericos/wiki/5:Equacoes-diferenciais-ordinarias-de-valor-inicial)
+6. [ ] [Métodos diretos para resolver sistemas lineares](https://github.com/CarlosAdir/Metodos-Numericos/wiki/6:Metodos-diretos-para-resolver-sistemas-lineares)
+7. [ ] [Técnicas Iterativas na Algebra de Matrizes](https://github.com/CarlosAdir/Metodos-Numericos/wiki/7:Tecnicas-Iterativas-na-Algebra-de-Matrizes)
+8. [ ] Teoria da Aproximação
+9. [ ] Aproximando autovalores
+10. [ ] Soluções numéricas de sistema de equações não lineares
+11. [ ] Problemas de valores de contorno para EDOs
+12. [ ] Soluções numéricas para EDPs
 
-* Problemas de valores de contorno para EDOs
+## Como contribuir
 
-* Soluções numéricas para EDPs
-    
+Caso queira se tornar um colaborador ou tenha ideias, códigos, dicas de implementação, contate através do e-mail carlos.adir.leite@gmail.com para maiores informações.
+
+## Autores
+
+Autor | e-mail
+------|-------
+Carlos Adir | carlos.adir.leite@gmail.com
