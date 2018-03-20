@@ -30,7 +30,7 @@ Inicialmente, os métodos que utilizaremos serão aplicáveis somente para EDOs 
 
 Mais a frente veremos como resolver EDOs de maior ordem.
 
-* [ ] [Os inputs](https://github.com/CarlosAdir/Metodos-Numericos/wiki/5:0:Inputs)
+* [X] [Os inputs](https://github.com/CarlosAdir/Metodos-Numericos/wiki/5:0:Inputs)
 * [ ] [O método de Euler](https://github.com/CarlosAdir/Metodos-Numericos/wiki/5:1:Metodo-de-Euler)
 * [ ] Os métodos de Taylor de maior ordem
 * [ ] O método de Runge-Kutta
