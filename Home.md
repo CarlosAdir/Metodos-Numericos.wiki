@@ -27,7 +27,7 @@ Metodos Numéricos
 1. [ ] Preliminares matemática e análises de erros
 2. [X] [Soluções de equações em uma variável](https://github.com/CarlosAdir/Metodos-Numericos/wiki/2:Solucoes-de-equacoes-uma-variavel)
 3. [X] [Interpolação e aproximação polinomial](https://github.com/CarlosAdir/Metodos-Numericos/wiki/3:Interpolacao-e-aproximacao-polinomial)
-4. [X] [Derivadas Numéricas e Integração](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Derivadas-Numéricas-e-Integracao)
+4. [X] [Derivadas Numéricas e Integração](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Derivadas-Numericas-e-Integracao)
 5. [X] [Equações diferenciais ordinárias de valor inicial](https://github.com/CarlosAdir/Metodos-Numericos/wiki/5:Equacoes-diferenciais-ordinarias-de-valor-inicial)
 6. [ ] [Métodos diretos para resolver sistemas lineares](https://github.com/CarlosAdir/Metodos-Numericos/wiki/6:Metodos-diretos-para-resolver-sistemas-lineares)
 7. [ ] [Técnicas Iterativas na Algebra de Matrizes](https://github.com/CarlosAdir/Metodos-Numericos/wiki/7:Tecnicas-Iterativas-na-Algebra-de-Matrizes)

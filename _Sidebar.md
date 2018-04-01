@@ -6,7 +6,7 @@
 
 * [Interpolação e aproximação polinomial](https://github.com/CarlosAdir/Metodos-Numericos/wiki/3:Interpolacao-e-aproximacao-polinomial)
 
-* [Derivadas Numéricas e Integração](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Derivadas-Numéricas-e-Integracao)
+* [Derivadas Numéricas e Integração](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:Derivadas-Numericas-e-Integracao)
 
 * [Equações diferenciais ordinárias de valor inicial](https://github.com/CarlosAdir/Metodos-Numericos/wiki/5:Equacoes-diferenciais-ordinarias-de-valor-inicial)
 
