@@ -19,3 +19,4 @@ Então como y(0) = 0.5 podemos encontrar o valor
 
 # Resultados
 
+![](https://raw.githubusercontent.com/CarlosAdir/Metodos-Numericos/master/5/imagens/1_1.png)

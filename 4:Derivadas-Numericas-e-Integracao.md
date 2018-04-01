@@ -7,7 +7,12 @@ Por isso, são desenvolvidos métodos de integração numérica, em que, assim c
 Este wiki serve para exemplificar os algoritmos de integração numérica, pois a demonstração das equações, análise de erros e outras coisas fogem do escopo. Nesta intenção, procure um livro texto.
 
 1. [X] [0:Inputs](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:0:Inputs)
-2. [ ] [1:Ordem Zero](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:1:Ordem-zero)
-3. [ ] [2:Ordem Um](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:2:Ordem-um)
-4. [ ] [3:Ordem Dois](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:3:Ordem-dois)
-5. [ ] [4:Ordem Três](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:4:Ordem-tres)
+2. [X] [1:Ordem Zero](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:1:Ordem-zero)
+3. [X] [2:Ordem Um](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:2:Ordem-um)
+4. [X] [3:Ordem Dois](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:3:Ordem-dois)
+5. [X] [4:Ordem Três](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:4:Ordem-tres)
+6. [X] [5:Ordem Quatro](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:5:Ordem-quatro)
+7. [ ] 6:Quadratura adapativa
+8. [ ] 7:Quadratura gaussiana
+9. [ ] 8:Integrais multiplas
+10. [ ] 9:Integrais impróprias

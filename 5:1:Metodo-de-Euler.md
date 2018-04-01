@@ -6,6 +6,10 @@ Nós temos uma EDO:
 
 quando t está no intervalo [a, b] and temos um valor inicial y(a) = c.
 
+O processo dessa resolução de EDO, obteremos uma curva que é próxima à verdadeira. A imagem abaixo é do exemplo 1.
+
+![](https://raw.githubusercontent.com/CarlosAdir/Metodos-Numericos/master/5/imagens/1_1.png)
+
 Então iremos fazer a técnica interativa com n passos.
 
 Os exemplos são os mesmos dos [inputs](https://github.com/CarlosAdir/Metodos-Numericos/wiki/5:0:Inputs):

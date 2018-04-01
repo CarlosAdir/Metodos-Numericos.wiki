@@ -1,4 +1,4 @@
-Da mesma maneira que temos a ordem dois e três, que utiliza a interpolação, a de ordem quatro também utiliza a interpolação. Para isso, seria necessário que n fosse divisível por 4, e resolvemos isso dividindo o intervalo [a, b] em 4n intervalos de igual comprimento. E cada intervalo é então integrado separadamente utilizando uma função interpoladora de terceira ordem.
+Da mesma maneira que temos a ordem dois e três, que utiliza a interpolação, a de ordem quatro também utiliza a interpolação. Para isso, seria necessário que n fosse divisível por 4, e resolvemos isso dividindo o intervalo [a, b] em 4n intervalos de igual comprimento. E cada intervalo é então integrado separadamente utilizando uma função interpoladora de quarta ordem.
 
 ![](https://raw.githubusercontent.com/CarlosAdir/Metodos-Numericos/master/4/imagens/5_1.png)
 
@@ -12,6 +12,6 @@ Então a soma de todas as seções de quarta ordem fica:
 
 Os exemplos são os mesmos dos [inputs](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:0:Inputs):
 
-* [ ] [Exemplo 1](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:5:Exemplo1)
-* [ ] [Exemplo 2](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:5:Exemplo2)
-* [ ] [Exemplo 3](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:5:Exemplo3)
+* [ ] [Exemplo 1](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:5:1:Exemplo)
+* [ ] [Exemplo 2](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:5:2:Exemplo)
+* [ ] [Exemplo 3](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:5:3:Exemplo)
