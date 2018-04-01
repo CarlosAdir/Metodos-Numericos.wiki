@@ -14,7 +14,7 @@ Em que
 
 Assim, podemos ter infinitas configurações, tais como mudar o tamanho de intervalos, deixar os n intervalos iguais, fazer ti como o ponto médio ou não do intervalo e assim por diante. Um exemplo é como a figura abaixo mostra.
 
-![](https://raw.githubusercontent.com/CarlosAdir/Metodos-Numericos/master/4/images/1_1.png)
+![](https://raw.githubusercontent.com/CarlosAdir/Metodos-Numericos/master/4/imagens/1_1.png)
 
 Mas as que mostraremos serão da esquerda, da direita e central.
 
