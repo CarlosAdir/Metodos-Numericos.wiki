@@ -10,7 +10,7 @@ E então calculamos a integral através da soma de diversos retângulos, e altur
 
 Em que
 
-<img src="https://latex.codecogs.com/gif.latex?t_i&space;\in&space;\left[x_i,&space;\&space;x_{i&plus;1}&space;\right&space;)" title="t_i \in \left[x_i, \ x_{i+1} \right )" />
+<img src="https://latex.codecogs.com/gif.latex?t_i&space;\in&space;\left[t_i,&space;\&space;t_{i&plus;1}&space;\right&space;]" title="t_i \in \left[t_i, \ x_{t+1} \right ]" />
 
 Assim, podemos ter infinitas configurações, tais como mudar o tamanho de intervalos, deixar os n intervalos iguais, fazer ti como o ponto médio ou não do intervalo e assim por diante. Um exemplo é como a figura abaixo mostra.
 
