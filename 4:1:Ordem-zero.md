@@ -32,6 +32,12 @@ E portanto, a integral vira:
 
 <img src="https://latex.codecogs.com/gif.latex?I&space;\approx&space;h&space;\cdot&space;\sum_{i=0}^{n-1}f(t_i)" title="I \approx h \cdot \sum_{i=0}^{n-1}f(t_i)" />
 
+Os exemplos são os mesmos dos [inputs](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:0:Inputs):
+
+* [ ] [Exemplo 1](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:1:Exemplo1)
+* [ ] [Exemplo 2](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:1:Exemplo2)
+* [ ] [Exemplo 3](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:1:Exemplo3)
+
 ## Direita
 
 Neste caso assumimos que
@@ -41,6 +47,12 @@ Neste caso assumimos que
 E portanto, a integral vira:
 
 <img src="https://latex.codecogs.com/gif.latex?I&space;\approx&space;h&space;\cdot&space;\sum_{i=1}^{n}f(t_i)" title="I \approx h \cdot \sum_{i=1}^{n}f(t_i)" />
+
+Os exemplos são os mesmos dos [inputs](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:0:Inputs):
+
+* [ ] [Exemplo 1](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:4:Exemplo1)
+* [ ] [Exemplo 2](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:5:Exemplo2)
+* [ ] [Exemplo 3](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:6:Exemplo3)
 
 ## Central
 
@@ -52,10 +64,8 @@ E portanto, a integral vira:
 
 <img src="https://latex.codecogs.com/gif.latex?I&space;\approx&space;h&space;\cdot&space;\sum_{i=0}^{n}f\left(\frac{1}{2}(t_i&plus;t_{i&plus;1})\right)" title="I \approx h \cdot \sum_{i=0}^{n}f\left(\frac{1}{2}(t_i+t_{i+1})\right)" />
 
-## Exemplos
-
 Os exemplos são os mesmos dos [inputs](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:0:Inputs):
 
-* [ ] [Exemplo 1](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:1:Exemplo1)
-* [ ] [Exemplo 2](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:1:Exemplo2)
-* [ ] [Exemplo 3](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:1:Exemplo3)
+* [ ] [Exemplo 7](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:7:Exemplo1)
+* [ ] [Exemplo 8](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:8:Exemplo2)
+* [ ] [Exemplo 9](https://github.com/CarlosAdir/Metodos-Numericos/wiki/4:9:Exemplo3)
